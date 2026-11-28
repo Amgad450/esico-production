@@ -1,0 +1,15 @@
+{
+  "name": "E-SICO Production System",
+  "short_name": "E-SICO",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f294a",
+  "theme_color": "#0f294a",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
